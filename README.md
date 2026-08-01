@@ -62,6 +62,7 @@ A versão antiga **"Asfalto Infinito"** (`site/`) foi arquivada e redireciona pa
 
 - Perfis carregados de `shared/data/membros.json`
 - Nome, cargo, cidade, ano de entrada e bio
+- Apelido de estrada (`roadName`), trilha (`soundtrack`) e primeiro rolê (`firstRide`)
 - Moto (modelo, ano, tipo, apelido, data de aquisição)
 - História de como a máquina foi adquirida / customizada
 

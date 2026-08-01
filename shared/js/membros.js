@@ -12,16 +12,78 @@ window.ArcanjosMembros = (function () {
       .replace(/"/g, '&quot;');
   }
 
-  function getDataUrl() {
+  function getScriptSrc() {
     var script = document.querySelector('script[src*="shared/js/membros.js"]');
-    if (!script) return '../shared/data/membros.json';
-    return script.getAttribute('src').replace('js/membros.js', 'data/membros.json');
+    if (!script) return '../shared/js/membros.js';
+    return script.getAttribute('src').split('?')[0];
+  }
+
+  function getDataUrl() {
+    return getScriptSrc().replace('js/membros.js', 'data/membros.json');
   }
 
   function getSharedBase() {
-    var script = document.querySelector('script[src*="shared/js/membros.js"]');
-    if (!script) return '../shared/';
-    return script.getAttribute('src').replace('js/membros.js', '');
+    return getScriptSrc().replace('js/membros.js', '');
+  }
+
+  function formatSoundtrack(soundtrack) {
+    if (!soundtrack) return '';
+    if (typeof soundtrack === 'string') return soundtrack;
+    var artist = soundtrack.artist || '';
+    var track = soundtrack.track || '';
+    if (artist && track) return artist + ' — ' + track;
+    return artist || track;
+  }
+
+  function formatFirstRide(firstRide) {
+    if (!firstRide) return '';
+    if (typeof firstRide === 'string') return firstRide;
+    var place = firstRide.place || '';
+    var year = firstRide.year || '';
+    if (place && year) return place + ' · ' + year;
+    return place || year;
+  }
+
+  function renderTraits(member) {
+    var traits = [];
+
+    if (member.roadName) {
+      traits.push({
+        label: 'Na estrada',
+        value: '“' + member.roadName + '”'
+      });
+    }
+
+    var soundtrack = formatSoundtrack(member.soundtrack);
+    if (soundtrack) {
+      traits.push({
+        label: 'Trilha',
+        value: soundtrack
+      });
+    }
+
+    var firstRide = formatFirstRide(member.firstRide);
+    if (firstRide) {
+      traits.push({
+        label: 'Primeiro rolê',
+        value: firstRide
+      });
+    }
+
+    if (!traits.length) return '';
+
+    return (
+      '<ul class="membro__traits">' +
+        traits.map(function (trait) {
+          return (
+            '<li class="membro__trait">' +
+              '<span class="membro__trait-label">' + escapeHtml(trait.label) + '</span> ' +
+              '<span class="membro__trait-value">' + escapeHtml(trait.value) + '</span>' +
+            '</li>'
+          );
+        }).join('') +
+      '</ul>'
+    );
   }
 
   function renderMember(member, sharedBase, index) {
@@ -55,6 +117,7 @@ window.ArcanjosMembros = (function () {
             '<h2 class="membro__name">' + escapeHtml(member.name) + '</h2>' +
             (member.bio ? '<p class="membro__bio">' + escapeHtml(member.bio) + '</p>' : '') +
           '</header>' +
+          renderTraits(member) +
           '<div class="membro__moto">' +
             '<div class="membro__moto-media">' +
               '<img src="' + escapeHtml(motoImg) + '" alt="' + escapeHtml(moto.name || 'Moto') + ' de ' + escapeHtml(member.name) + '" loading="lazy" width="640" height="400">' +

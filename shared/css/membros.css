@@ -74,7 +74,42 @@
   font-size: 0.98rem;
   line-height: 1.6;
   max-width: 36rem;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.membro__traits {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem 1.5rem;
+  max-width: 36rem;
+}
+
+.membro__trait {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.membro__trait-label,
+.membro__trait-value {
+  display: block;
+}
+
+.membro__trait-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--membros-accent);
+}
+
+.membro__trait-value {
+  color: #c8c4bc;
+  font-size: 0.95rem;
+  line-height: 1.4;
 }
 
 .membro__moto {
@@ -187,6 +222,12 @@
   color: #fff;
   filter: brightness(1.1);
   transform: translateY(-1px);
+}
+
+@media (min-width: 560px) {
+  .membro__traits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (min-width: 769px) {

@@ -10,6 +10,15 @@
       "since": "2017",
       "photo": "img/profile-pic.jpg",
       "bio": "Fundou o Arcanjos de Aço em 07/09/2017 em Rio das Ostras. Mora na Suíça e mantém o código vivo: respeito, lealdade, custom e estrada.",
+      "roadName": "Suíço",
+      "soundtrack": {
+        "artist": "AC/DC",
+        "track": "Highway to Hell"
+      },
+      "firstRide": {
+        "place": "Sede Village → orla RDO",
+        "year": "2017"
+      },
       "moto": {
         "name": "Harley Fat Bob",
         "year": "2015",
@@ -28,6 +37,15 @@
       "since": "2018",
       "photo": "img/gallery/ig-DXpImOtFrNL.jpg",
       "bio": "Um dos primeiros a vestir o colete depois da fundação. Presença firme nos rolês longos e nos churrascões da base.",
+      "roadName": "883",
+      "soundtrack": {
+        "artist": "Lynyrd Skynyrd",
+        "track": "Free Bird"
+      },
+      "firstRide": {
+        "place": "Rio das Ostras → Búzios",
+        "year": "2018"
+      },
       "moto": {
         "name": "Sportster 883",
         "year": "2012",
@@ -46,6 +64,15 @@
       "since": "2019",
       "photo": "img/gallery/ig-DZLIW4BOTm-.jpg",
       "bio": "Chegou pelo Instagram, ficou pela irmandade. Responsável por várias customizações leves na garagem da sede.",
+      "roadName": "Solo",
+      "soundtrack": {
+        "artist": "Black Sabbath",
+        "track": "Paranoid"
+      },
+      "firstRide": {
+        "place": "Macaé → Village",
+        "year": "2019"
+      },
       "moto": {
         "name": "Softail Custom",
         "year": "2009",
@@ -64,6 +91,15 @@
       "since": "2024",
       "photo": "img/gallery/ig-DXsjXw_jBCp.jpg",
       "bio": "Entrou há dois anos. Diz que o motoclubismo mudou depois de rodar com os Arcanjos — lealdade, estrada e respeito mútuo.",
+      "roadName": "Vulcan",
+      "soundtrack": {
+        "artist": "Foo Fighters",
+        "track": "Everlong"
+      },
+      "firstRide": {
+        "place": "Costa do Sol → Búzios",
+        "year": "2024"
+      },
       "moto": {
         "name": "Kawasaki Vulcan S",
         "year": "2021",
@@ -82,6 +118,15 @@
       "since": "2020",
       "photo": "img/gallery/ig-DZBorxelzFH.jpg",
       "bio": "Sempre na retaguarda do pelotão. Quem fica pra trás, ele espera — código de estrada na prática.",
+      "roadName": "Retaguarda",
+      "soundtrack": {
+        "artist": "Metallica",
+        "track": "Nothing Else Matters"
+      },
+      "firstRide": {
+        "place": "Barra → sede Village",
+        "year": "2020"
+      },
       "moto": {
         "name": "Harley Iron 883",
         "year": "2017",
@@ -100,6 +145,15 @@
       "since": "2021",
       "photo": "img/gallery/ig-DZrzGZilit1.jpg",
       "bio": "Vem do interior fluminense pra quase todo rolê. Distância nunca foi desculpa.",
+      "roadName": "Interior",
+      "soundtrack": {
+        "artist": "Charlie Brown Jr.",
+        "track": "Só os Loucos Sabem"
+      },
+      "firstRide": {
+        "place": "Casimiro → Região dos Lagos",
+        "year": "2021"
+      },
       "moto": {
         "name": "Yamaha Midnight Star 950",
         "year": "2014",
@@ -118,6 +172,15 @@
       "since": "2022",
       "photo": "img/gallery/ig-DX4_RgTjns_.jpg",
       "bio": "Mais novo do pelotão fixo. Aprendeu o ritual de estrada na prática, rolê após rolê.",
+      "roadName": "Novato",
+      "soundtrack": {
+        "artist": "Raimundos",
+        "track": "Mulher de Fases"
+      },
+      "firstRide": {
+        "place": "Churrascão Village",
+        "year": "2022"
+      },
       "moto": {
         "name": "Honda Shadow 750",
         "year": "2010",
@@ -136,6 +199,15 @@
       "since": "2019",
       "photo": "img/about.jpg",
       "bio": "Ponto de apoio quando o pelotão para em Búzios. Casa aberta, café pronto, moto sempre no ponto.",
+      "roadName": "Búzios",
+      "soundtrack": {
+        "artist": "Steppenwolf",
+        "track": "Born to Be Wild"
+      },
+      "firstRide": {
+        "place": "Posto RJ-106 → Village",
+        "year": "2019"
+      },
       "moto": {
         "name": "Harley Street Bob",
         "year": "2018",
