@@ -41,7 +41,7 @@
   function detectActive() {
     var path = (global.location.pathname || '').replace(/\/+$/, '');
     if (/\/loja$/i.test(path)) return 'loja';
-    if (/\/membros$/i.test(path) || /\/galeria$/i.test(path)) return 'more';
+    if (/\/membros/i.test(path) || /\/galeria$/i.test(path)) return 'more';
     var hash = (global.location.hash || '').replace(/^#/, '');
     if (SECTION_TO_TAB[hash]) return SECTION_TO_TAB[hash];
     return 'home';
@@ -85,7 +85,7 @@
       { href: root + 'loja/', label: 'Loja', page: /\/loja$/i },
       { href: sectionHref(home, 'eventos'), label: 'Eventos' },
       { href: sectionHref(home, 'faq'), label: 'FAQ' },
-      { href: root + 'membros/', label: 'Irmãos', page: /\/membros$/i },
+      { href: root + 'membros/', label: 'Irmãos', page: /\/membros/i },
       { href: root + 'galeria/', label: 'Galeria', page: /\/galeria$/i }
     ];
 

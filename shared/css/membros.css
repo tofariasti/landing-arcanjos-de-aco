@@ -176,12 +176,41 @@
   line-height: 1.7;
 }
 
+.membros__modelo {
+  margin: -1.25rem 0 2.25rem;
+}
+
+.membros__modelo a {
+  color: var(--membros-accent, #c41e1e);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.membros__modelo a:hover,
+.membros__modelo a:focus-visible {
+  color: #fff;
+}
+
 .membros__note {
   margin-top: 2.5rem;
   font-size: 0.82rem;
   color: #666;
   font-style: italic;
   text-align: center;
+}
+
+.membros__note a {
+  color: #999;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.membros__note a:hover,
+.membros__note a:focus-visible {
+  color: #fff;
 }
 
 /* Teaser nas landings */

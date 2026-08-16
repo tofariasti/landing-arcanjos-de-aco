@@ -1,0 +1,346 @@
+/* Modelo de perfil — briefing para irmãos */
+.modelo {
+  --blood: #c41e1e;
+  --bone: #e8e4dc;
+  --line: rgba(255, 255, 255, 0.1);
+  padding: 1.5rem 1.15rem 3rem;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(196, 30, 30, 0.16), transparent 52%);
+}
+
+.modelo__shell {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.modelo__brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  color: #777;
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.modelo__brand strong {
+  color: var(--blood);
+  font-weight: 700;
+}
+
+.modelo h1 {
+  font-family: var(--font-display, 'Oswald', sans-serif);
+  font-size: clamp(1.85rem, 6vw, 3.4rem);
+  line-height: 0.95;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.modelo__lead {
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  line-height: 1.4;
+  color: #b8b4ac;
+  max-width: 40rem;
+  margin-bottom: 1.75rem;
+}
+
+.modelo__need {
+  display: grid;
+  gap: 0.85rem;
+  margin-bottom: 1.75rem;
+}
+
+.modelo__need-item {
+  border: 2px solid var(--blood);
+  background: rgba(196, 30, 30, 0.08);
+  padding: 1rem 1.05rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.85rem;
+  align-items: start;
+}
+
+.modelo__badge {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--blood);
+  color: #fff;
+  font-family: var(--font-display, 'Oswald', sans-serif);
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.modelo__need-item h2 {
+  font-family: var(--font-display, 'Oswald', sans-serif);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.modelo__need-item p {
+  font-size: 0.98rem;
+  line-height: 1.4;
+  color: #c8c4bc;
+}
+
+.modelo__preview-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 0.7rem;
+}
+
+.modelo__preview {
+  border: 1px solid var(--line);
+  background: #121212;
+  padding: 1.15rem 1.05rem 1.25rem;
+}
+
+.modelo__meta {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 0.4rem;
+}
+
+.modelo__name {
+  font-family: var(--font-display, 'Oswald', sans-serif);
+  font-size: clamp(1.7rem, 5vw, 2.8rem);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.modelo__bio {
+  color: #aaa;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  margin-bottom: 1.15rem;
+}
+
+.modelo__traits {
+  display: grid;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.modelo__trait span {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--blood);
+  margin-bottom: 0.2rem;
+}
+
+.modelo__trait strong {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #c8c4bc;
+}
+
+.modelo__layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.modelo__slot {
+  position: relative;
+  border: 3px dashed #c41e1e;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      #101010,
+      #101010 12px,
+      #161616 12px,
+      #161616 24px
+    );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  padding: 1.5rem 1rem;
+}
+
+.modelo__slot--portrait { min-height: 16rem; }
+.modelo__slot--moto { min-height: 11rem; }
+
+.modelo__slot svg {
+  width: 4.5rem;
+  height: 4.5rem;
+  stroke: #e8e4dc;
+  fill: none;
+  stroke-width: 2;
+  margin-bottom: 0.6rem;
+  opacity: 0.85;
+}
+
+.modelo__slot--moto svg {
+  width: 7.5rem;
+  height: 3.6rem;
+}
+
+.modelo__slot-kicker {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--blood);
+  margin-bottom: 0.2rem;
+}
+
+.modelo__slot-title {
+  font-family: var(--font-display, 'Oswald', sans-serif);
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.modelo__slot-hint {
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  color: #b8b4ac;
+}
+
+.modelo__num {
+  position: absolute;
+  top: 0.7rem;
+  left: 0.7rem;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: var(--blood);
+  color: #fff;
+  font-family: var(--font-display, 'Oswald', sans-serif);
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modelo__machine {
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.modelo__machine-body { padding: 1rem 1.05rem 1.15rem; }
+
+.modelo__label {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--blood);
+  margin-bottom: 0.3rem;
+}
+
+.modelo__moto-name {
+  font-family: var(--font-display, 'Oswald', sans-serif);
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-bottom: 0.2rem;
+}
+
+.modelo__moto-meta {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 0.85rem;
+}
+
+.modelo__story {
+  color: #b8b4ac;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.modelo__foot {
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font-size: 1.05rem;
+  line-height: 1.45;
+  color: #c8c4bc;
+  text-align: center;
+}
+
+.modelo__foot b { color: #fff; }
+
+.modelo__cta {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  margin: 1.25rem auto 0;
+  padding: 0.9rem 1.5rem;
+  background: var(--blood);
+  color: #fff;
+  font-family: var(--font-display, 'Oswald', sans-serif);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.modelo__cta:visited { color: #fff; }
+
+.modelo__cta:hover {
+  color: #fff;
+  filter: brightness(1.12);
+}
+
+.modelo__back {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+  color: #888;
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.modelo__back:hover { color: #fff; }
+
+@media (min-width: 640px) {
+  .modelo {
+    padding: 2.5rem 1.5rem 3.5rem;
+  }
+
+  .modelo__need {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .modelo__traits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .modelo__preview {
+    padding: 1.75rem 1.6rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .modelo__layout {
+    grid-template-columns: 1fr 260px;
+    align-items: stretch;
+  }
+
+  .modelo__slot--portrait {
+    min-height: 100%;
+  }
+}
