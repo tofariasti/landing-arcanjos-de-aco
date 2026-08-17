@@ -1,4 +1,8 @@
 /* Modelo de perfil — briefing para irmãos */
+body.modelo-bare {
+  padding-top: 0;
+}
+
 .modelo {
   --blood: #c41e1e;
   --bone: #e8e4dc;
