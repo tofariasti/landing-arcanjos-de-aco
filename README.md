@@ -4,7 +4,7 @@ Três conceitos de landing page para o motoclube **Arcanjos de Aço MC** (Rio da
 
 [![Site](https://img.shields.io/badge/site-arcanjosdeacomc.com.br-brightgreen)](https://arcanjosdeacomc.com.br/)
 
-Site oficial: [https://arcanjosdeacomc.com.br/](https://arcanjosdeacomc.com.br/) — a raiz abre a versão **TERRITÓRIO**.
+Site oficial: [https://arcanjosdeacomc.com.br/](https://arcanjosdeacomc.com.br/) — página Em breve, sem o caminho `/v2-territorio/`.
 
 ## Hub de apresentação
 
@@ -15,7 +15,7 @@ Site oficial: [https://arcanjosdeacomc.com.br/](https://arcanjosdeacomc.com.br/)
 | Versão | Conceito | URL |
 |--------|----------|-----|
 | V1 | **RAÇA** — Abutres-inspired, preloader, ticker, mapa territorial, masonry | [/v1-raca/](https://arcanjosdeacomc.com.br/v1-raca/) |
-| V2 | **TERRITÓRIO** — Split hero, mapa RJ interativo, timeline, carrossel IG | [/v2-territorio/](https://arcanjosdeacomc.com.br/v2-territorio/) |
+| V2 | **TERRITÓRIO** — Split hero, mapa RJ interativo, timeline, carrossel IG | [/v2-territorio/previa.html](https://arcanjosdeacomc.com.br/v2-territorio/previa.html) |
 | V3 | **AÇO ESTRADA** — Ken Burns, chapter nav, filmstrip, CTAs cinematográficos | [/v3-aco-estrada/](https://arcanjosdeacomc.com.br/v3-aco-estrada/) |
 
 ### Páginas dedicadas
@@ -86,10 +86,10 @@ URLs locais:
 
 | Página | URL |
 |--------|-----|
-| Site (redireciona para V2) | http://localhost:5500/ |
+| Site (Em breve) | http://localhost:5500/ |
 | Hub de conceitos | http://localhost:5500/conceitos/ |
 | V1 RAÇA | http://localhost:5500/v1-raca/ |
-| V2 TERRITÓRIO | http://localhost:5500/v2-territorio/ |
+| V2 TERRITÓRIO (rascunho) | http://localhost:5500/v2-territorio/previa.html |
 | V3 AÇO ESTRADA | http://localhost:5500/v3-aco-estrada/ |
 | Loja | http://localhost:5500/loja/ |
 | Irmãos | http://localhost:5500/membros/ |
@@ -106,7 +106,7 @@ Gera previews em `assets/img/previews/` (cards do hub) e screenshots responsivos
 
 ```
 arcanjosdeaco/
-├── index.html                 # Redireciona para v2-territorio/
+├── index.html                 # Em breve — página pública na raiz
 ├── conceitos/index.html       # Hub — seletor das 3 versões
 ├── assets/css/hub.css
 ├── assets/img/previews/       # Screenshots para cards do hub
