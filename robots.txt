@@ -4,6 +4,7 @@ Allow: /
 
 # Conceitos de demo / arquivo
 Disallow: /conceitos/
+Disallow: /v2-territorio/previa.html
 Disallow: /v1-raca/
 Disallow: /v3-aco-estrada/
 Disallow: /site/
