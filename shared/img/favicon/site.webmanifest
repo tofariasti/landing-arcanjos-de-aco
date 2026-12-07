@@ -1,8 +1,9 @@
 {
   "name": "Arcanjos de Aço MC",
   "short_name": "A.A.M.C.",
-  "description": "Motoclube Arcanjos de Aço — sede Minas Gerais",
-  "start_url": "../../../v2-territorio/",
+  "description": "Motoclube Arcanjos de Aço — nascido em Rio das Ostras (2017). Sede atual: Minas Gerais.",
+  "start_url": "/",
+  "lang": "pt-BR",
   "display": "standalone",
   "background_color": "#080808",
   "theme_color": "#080808",

@@ -77,13 +77,15 @@ body {
 
 .soon__quote {
   max-width: 28rem;
-  margin-top: 1.35rem;
+  margin: 1.35rem 0 0;
   font-size: 1.15rem;
   font-style: italic;
   font-weight: 400;
   line-height: 1.45;
   color: var(--white);
 }
+
+.soon__quote p { margin: 0; }
 
 .soon__values {
   display: flex;
@@ -137,11 +139,19 @@ body {
   text-transform: uppercase;
 }
 
+.soon__social svg {
+  width: 1rem;
+  height: 1rem;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
 .soon__social a:hover,
 .soon__social a:focus-visible {
   border-color: var(--signal);
   color: var(--white);
-  outline: none;
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
 }
 
 .soon__credit {
