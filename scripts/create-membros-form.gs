@@ -93,7 +93,7 @@ function preencherFormularioMembros() {
     'Material para a página de irmãos no site.\n\n' +
     'São 2 fotos + uns textos. Não precisa ficar literário — a gente edita depois.\n\n' +
     'Veja o modelo do perfil:\n' +
-    'https://tofariasti.github.io/landing-arcanjos-de-aco/membros/modelo/'
+    'https://arcanjosdeacomc.com.br/membros/modelo/'
   );
   form.setCollectEmail(false);
   form.setLimitOneResponsePerUser(false);

@@ -2,28 +2,30 @@
 
 Três conceitos de landing page para o motoclube **Arcanjos de Aço MC** (Rio das Ostras, RJ), mais páginas dedicadas de **loja** e **irmãos** — com assets compartilhados, hub de seleção e deploy no GitHub Pages.
 
-[![Live Demo](https://img.shields.io/badge/demo-online-brightgreen)](https://tofariasti.github.io/landing-arcanjos-de-aco/)
+[![Site](https://img.shields.io/badge/site-arcanjosdeacomc.com.br-brightgreen)](https://arcanjosdeacomc.com.br/)
+
+Site oficial: [https://arcanjosdeacomc.com.br/](https://arcanjosdeacomc.com.br/) — a raiz abre a versão **TERRITÓRIO**.
 
 ## Hub de apresentação
 
-**Escolha a versão:** [https://tofariasti.github.io/landing-arcanjos-de-aco/](https://tofariasti.github.io/landing-arcanjos-de-aco/)
+**Escolha a versão:** [https://arcanjosdeacomc.com.br/conceitos/](https://arcanjosdeacomc.com.br/conceitos/)
 
 ### Landings
 
 | Versão | Conceito | URL |
 |--------|----------|-----|
-| V1 | **RAÇA** — Abutres-inspired, preloader, ticker, mapa territorial, masonry | [/v1-raca/](https://tofariasti.github.io/landing-arcanjos-de-aco/v1-raca/) |
-| V2 | **TERRITÓRIO** — Split hero, mapa RJ interativo, timeline, carrossel IG | [/v2-territorio/](https://tofariasti.github.io/landing-arcanjos-de-aco/v2-territorio/) |
-| V3 | **AÇO ESTRADA** — Ken Burns, chapter nav, filmstrip, CTAs cinematográficos | [/v3-aco-estrada/](https://tofariasti.github.io/landing-arcanjos-de-aco/v3-aco-estrada/) |
+| V1 | **RAÇA** — Abutres-inspired, preloader, ticker, mapa territorial, masonry | [/v1-raca/](https://arcanjosdeacomc.com.br/v1-raca/) |
+| V2 | **TERRITÓRIO** — Split hero, mapa RJ interativo, timeline, carrossel IG | [/v2-territorio/](https://arcanjosdeacomc.com.br/v2-territorio/) |
+| V3 | **AÇO ESTRADA** — Ken Burns, chapter nav, filmstrip, CTAs cinematográficos | [/v3-aco-estrada/](https://arcanjosdeacomc.com.br/v3-aco-estrada/) |
 
 ### Páginas dedicadas
 
 | Página | Conteúdo | URL |
 |--------|----------|-----|
-| Loja | Catálogo oficial — compra via WhatsApp ou Mercado Livre | [/loja/](https://tofariasti.github.io/landing-arcanjos-de-aco/loja/) |
-| Irmãos | Perfis dos membros, moto de cada um e história da máquina | [/membros/](https://tofariasti.github.io/landing-arcanjos-de-aco/membros/) |
+| Loja | Catálogo oficial — compra via WhatsApp ou Mercado Livre | [/loja/](https://arcanjosdeacomc.com.br/loja/) |
+| Irmãos | Perfis dos membros, moto de cada um e história da máquina | [/membros/](https://arcanjosdeacomc.com.br/membros/) |
 
-A versão antiga **"Asfalto Infinito"** (`site/`) foi arquivada e redireciona para o hub.
+A versão antiga **"Asfalto Infinito"** (`site/`) foi arquivada e redireciona para o hub de conceitos.
 
 ## Screenshots
 
@@ -84,7 +86,8 @@ URLs locais:
 
 | Página | URL |
 |--------|-----|
-| Hub | http://localhost:5500/ |
+| Site (redireciona para V2) | http://localhost:5500/ |
+| Hub de conceitos | http://localhost:5500/conceitos/ |
 | V1 RAÇA | http://localhost:5500/v1-raca/ |
 | V2 TERRITÓRIO | http://localhost:5500/v2-territorio/ |
 | V3 AÇO ESTRADA | http://localhost:5500/v3-aco-estrada/ |
@@ -103,7 +106,8 @@ Gera previews em `assets/img/previews/` (cards do hub) e screenshots responsivos
 
 ```
 arcanjosdeaco/
-├── index.html                 # Hub — seletor das 3 versões
+├── index.html                 # Redireciona para v2-territorio/
+├── conceitos/index.html       # Hub — seletor das 3 versões
 ├── assets/css/hub.css
 ├── assets/img/previews/       # Screenshots para cards do hub
 ├── loja/                      # Loja oficial (página dedicada)
@@ -129,7 +133,7 @@ arcanjosdeaco/
 ├── v1-raca/                   # Versão 1 — RAÇA
 ├── v2-territorio/             # Versão 2 — TERRITÓRIO
 ├── v3-aco-estrada/            # Versão 3 — AÇO ESTRADA
-├── site/index.html            # Redirect → hub (compat. URL antiga)
+├── site/index.html            # Redirect → conceitos/ (compat. URL antiga)
 ├── screenshots/
 ├── scripts/
 │   ├── sync-instagram.mjs
@@ -169,8 +173,9 @@ URLs centralizadas em `shared/data/social.json`.
 ---
 
 <p align="center">
-  <a href="https://tofariasti.github.io/landing-arcanjos-de-aco/">🌐 Hub</a> ·
-  <a href="https://tofariasti.github.io/landing-arcanjos-de-aco/loja/">🛒 Loja</a> ·
-  <a href="https://tofariasti.github.io/landing-arcanjos-de-aco/membros/">🏍️ Irmãos</a> ·
+  <a href="https://arcanjosdeacomc.com.br/">🌐 Site</a> ·
+  <a href="https://arcanjosdeacomc.com.br/conceitos/">Hub</a> ·
+  <a href="https://arcanjosdeacomc.com.br/loja/">🛒 Loja</a> ·
+  <a href="https://arcanjosdeacomc.com.br/membros/">🏍️ Irmãos</a> ·
   <a href="https://fariasdigital.com.br/">🏢 Farias Digital</a>
 </p>
