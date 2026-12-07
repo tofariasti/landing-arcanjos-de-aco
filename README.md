@@ -161,7 +161,7 @@ Todas as versões consomem o mesmo `shared/data/instagram.json`. O script `sync-
 URLs centralizadas em `shared/data/social.json`.
 
 - Instagram: [@arcanjos_de_aco](https://www.instagram.com/arcanjos_de_aco/)
-- Facebook: [Arcanjos de Aço MC](https://www.facebook.com/arcanjosdeacomc)
+- Facebook: [Arcanjos de Aço MC](https://www.facebook.com/share/14uPrTJcGS7/?mibextid=wwXIfr)
 
 ## Autor
 
