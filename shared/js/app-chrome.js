@@ -78,7 +78,7 @@
 
     var path = (global.location.pathname || '').replace(/\/+$/, '');
     var links = [
-      { href: sectionHref(home, 'movimento'), label: 'Em movimento' },
+      { href: sectionHref(home, 'movimento'), label: 'Home' },
       { href: sectionHref(home, 'capitulos'), label: 'Capítulos' },
       { href: sectionHref(home, 'historia'), label: 'História' },
       { href: sectionHref(home, 'garagem'), label: 'Garagem' },
