@@ -743,6 +743,18 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 400; text-transform:
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+.eventos__soon {
+  margin: 0.25rem var(--app-gutter) 0.5rem;
+  padding: 2.25rem 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--white);
+}
+
 .eventos__hero {
   max-width: none;
   margin: 0 0 1.25rem;
