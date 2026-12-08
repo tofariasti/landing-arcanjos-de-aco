@@ -1,15 +1,6 @@
-# Arcanjos de Aço MC — https://arcanjosdeacomc.com.br/
+# Arcanjos de Aço MC — fora dos buscadores
+# O crawl fica liberado para o robô ler o noindex de cada página.
+# Bloquear aqui impediria essa leitura e a URL poderia continuar no índice.
 User-agent: *
 Allow: /
 
-# Rascunhos, conceitos e páginas internas
-Disallow: /conceitos/
-Disallow: /v1-raca/
-Disallow: /v3-aco-estrada/
-Disallow: /site/
-Disallow: /screenshots/
-Disallow: /assets/img/previews/
-Disallow: /membros/form/
-Disallow: /membros/modelo/
-
-Sitemap: https://arcanjosdeacomc.com.br/sitemap.xml
