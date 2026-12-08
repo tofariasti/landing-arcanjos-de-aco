@@ -2,6 +2,21 @@
   'use strict';
 
   var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var assetBase = (function () {
+    var scripts = document.getElementsByTagName('script');
+    for (var i = scripts.length - 1; i >= 0; i--) {
+      var src = scripts[i].getAttribute('src') || '';
+      if (src.indexOf('assets/js/main.js') !== -1) {
+        return src.replace(/assets\/js\/main\.js.*$/, '');
+      }
+    }
+    return '';
+  })();
+
+  function asset(path) {
+    if (!path || /^(?:https?:|\/|\.\.)/.test(path)) return path;
+    return assetBase + path;
+  }
 
   document.addEventListener('DOMContentLoaded', function () {
     initSmoothScroll();
@@ -236,7 +251,7 @@
       timer = null;
     }
 
-    fetch('assets/data/instagram-reels.json')
+    fetch(asset('assets/data/instagram-reels.json'))
       .then(function (res) {
         if (!res.ok) throw new Error('reels json missing');
         return res.json();
@@ -268,7 +283,7 @@
           video.preload = 'none';
           video.loop = videoItems.length === 1;
           /* No poster — avoids static JPG flashes between clips */
-          video.src = item.video;
+          video.src = asset(item.video);
           video.addEventListener('error', function () {
             dropFailedVideo(video);
           });

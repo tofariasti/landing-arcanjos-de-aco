@@ -4,7 +4,7 @@ Três conceitos de landing page para o motoclube **Arcanjos de Aço MC** (Rio da
 
 [![Site](https://img.shields.io/badge/site-arcanjosdeacomc.com.br-brightgreen)](https://arcanjosdeacomc.com.br/)
 
-Site oficial: [https://arcanjosdeacomc.com.br/](https://arcanjosdeacomc.com.br/) — página Em breve, sem o caminho `/v2-territorio/`.
+Site oficial: [https://arcanjosdeacomc.com.br/](https://arcanjosdeacomc.com.br/) — home Território, loja, irmãos e galeria.
 
 ## Hub de apresentação
 

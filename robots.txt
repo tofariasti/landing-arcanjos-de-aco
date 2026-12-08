@@ -5,7 +5,6 @@ Allow: /
 # Rascunhos, conceitos e páginas internas
 Disallow: /conceitos/
 Disallow: /v1-raca/
-Disallow: /v2-territorio/
 Disallow: /v3-aco-estrada/
 Disallow: /site/
 Disallow: /screenshots/
